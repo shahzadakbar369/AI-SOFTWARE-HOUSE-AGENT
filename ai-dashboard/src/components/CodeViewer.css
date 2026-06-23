@@ -1,0 +1,106 @@
+.code-empty {
+  text-align: center;
+  padding: 48px 24px;
+  color: var(--text);
+}
+.code-empty-icon { font-size: 32px; margin-bottom: 12px; }
+.code-empty-hint { font-size: 13px; margin-top: 8px; font-family: var(--mono); color: var(--text); opacity: 0.7; }
+
+.code-layout { display: flex; flex-direction: column; gap: 20px; }
+
+.code-structure {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.code-structure-title { font-size: 13px; color: var(--text); margin-bottom: 10px; }
+.code-structure-title code { color: var(--accent); font-size: 13px; }
+
+.folder-list { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.folder-item { font-size: 12px; font-family: var(--mono); color: var(--text-h); background: var(--bg); border: 1px solid var(--border); padding: 3px 10px; border-radius: 6px; }
+
+.code-explorer {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.file-sidebar {
+  background: var(--social-bg);
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+}
+
+.sidebar-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+  color: var(--text);
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.file-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 10px 14px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.1s;
+}
+
+.file-btn:hover { background: var(--accent-bg); }
+.file-btn.active { background: var(--accent-bg); border-left: 2px solid var(--accent); }
+
+.file-type { font-size: 10px; text-transform: uppercase; color: var(--accent); font-weight: 600; letter-spacing: 0.6px; margin-bottom: 2px; }
+.file-path { font-size: 13px; font-weight: 500; color: var(--text-h); }
+.file-dir { font-size: 11px; color: var(--text); font-family: var(--mono); margin-top: 1px; opacity: 0.7; }
+
+.file-viewer { display: flex; flex-direction: column; overflow: hidden; }
+
+.file-viewer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--social-bg);
+  font-size: 13px;
+  font-family: var(--mono);
+  color: var(--text-h);
+}
+
+.file-type-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+
+.file-content {
+  flex: 1;
+  margin: 0;
+  padding: 20px;
+  background: var(--code-bg);
+  font-family: var(--mono);
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--text-h);
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
